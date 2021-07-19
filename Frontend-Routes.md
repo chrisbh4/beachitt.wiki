@@ -37,6 +37,18 @@ This page displays an individual rental unit page. The page will also displays a
 * `PUT /units/:id/users/:id`
 * `DELETE /units/:id`
 
+## `/units/new/:id`
 
+This page displays a new rental unit form for logged in Users only. Will also display a navigation bar with login/signup/logout buttons.
 
+* `GET /units/new/:id`
+* `POST /units/new/:id/users/:id`
+
+## `/reviews/units/:id
+This page displays reviews for the specified rental unit. Also displays a navigation bar with login/signup/logout buttons.Logged in users can post/edit/delete their own reviews for that individual rental unit.
+
+* `GET /reviews/units/:id`
+* `POST /reviews/units/:id`
+* `PUT /reviews/:id`
+* `DELETE /reviews/:id`
 
