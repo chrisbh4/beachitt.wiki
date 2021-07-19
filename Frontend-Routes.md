@@ -21,3 +21,22 @@ This page displays a signup form.
 
 ## `/`
 This page displays the home page, which displays the top 10 most rented properties, top 10 highest rated properties , top 10 cheapest properties, this page also displays a navigation bar with login/signup or logout buttons.Each property is linked to their own rental unit page
+
+* `GET /`
+
+## `/units`
+
+This page displays all rental units that have been posted and are available to be booked.A logged in user can select each rental unit and go on its page as well as a navigation bar with login/signup or logout buttons
+
+* `GET /units`
+
+## `/units/:id`
+This page displays an individual rental unit page. The page will also displays a navigation bar with login/signup/logout buttons. The page also displays the dates that the rental property is  booked , a description of the rental property , images and reviews, for logged in Users a form is displayed for bookings.Also will render a edit button for logged in User’s that own the rental unit
+* `GET /units/:id`
+* `POST /units/:id/users/:id`
+* `PUT /units/:id/users/:id`
+* `DELETE /units/:id`
+
+
+
+
