@@ -23,7 +23,7 @@
 |   DistanceFromBeach   |   integer  |   not null   |
 |          lat          |   decimal  |   not null   |
 |          lng          |   decimal  |   not null   |
-|     RentalUnitType    |   integer  | not null, FK |
+|       UnitTypeId      |   integer  | not null, FK |
 |          Pool         |   boolean  |   not null   |
 |         Price         |   decimal  |   not null   |
 | RentalUnitDescription |   string   |   not null   |
