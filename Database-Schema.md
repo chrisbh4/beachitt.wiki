@@ -2,7 +2,7 @@
 |   Column Name   | Data Type |      Details      |
 |:---------------:|:---------:|:-----------------:|
 |        Id       |  integer  |     not null, PK  |
-|       Name      |   string  |      not null     |
+|     Fullname    |   string  |      not null     |
 |     Username    |   string  |      not null     |
 |      Email      |   string  |      not null     |
 |  HashedPassword |  integer  |      not null     |
