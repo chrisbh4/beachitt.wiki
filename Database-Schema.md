@@ -5,7 +5,6 @@
 |       Name      |   string  |      not null     |
 |     Username    |   string  |      not null     |
 |      Email      |   string  |      not null     |
-|     OwnerId     |  integer  |        null       |
 |  HashedPassword |  integer  |      not null     |
 * Username: unique
 * Email : unique
@@ -15,7 +14,6 @@
 |:---------------------:|:----------:|:------------:|
 |           Id          |   integer  | not null, PK |
 |         Title         |   string   |   not null   |
-|         UserId        |   integer  |  not null,FK |
 |         OwnerId       |   integer  |  not null,FK |
 |        Address        |   string   |   not null   |
 |         State         |   string   |   not null   |
@@ -25,13 +23,13 @@
 |   DistanceFromBeach   |   integer  |   not null   |
 |          lat          |   decimal  |   not null   |
 |          lng          |   decimal  |   not null   |
-|     RentalUnitType    |   string   |   not null   |
+|     RentalUnitType    |   integer  | not null, FK |
 |          Pool         |   boolean  |   not null   |
 |         Price         |   decimal  |   not null   |
 | RentalUnitDescription |   string   |   not null   |
 |      totalRentals     |   integer  |    null      |
 * Address : unique
-* UserId references Users, OwnerId references Users
+* UserId references Users, OwnerId references Users, RentalUnitType references UnitType
 
 ## Images
 |  Column Name | Data Type |    Details    |
