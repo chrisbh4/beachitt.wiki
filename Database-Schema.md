@@ -5,7 +5,6 @@
 |       Name      |   string  |      not null     |
 |     Username    |   string  |      not null     |
 |      Email      |   string  |      not null     |
-| PastUnitHistory |  integer  |        null       |
 |  HashedPassword |  integer  |      not null     |
 * Username: unique
 * Email : unique
