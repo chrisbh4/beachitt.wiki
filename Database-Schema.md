@@ -63,5 +63,5 @@
 |    UserId   |  integer  | not null , FK |
 |  StartDate  |  dateTime |    not null   |
 |   EndDate   |  dateTime |    not null   |
-|  LandlordId |  integer  | not null , FK |
-* LandlordId references Landlord , UserId references Users
+| RentalUnitId|  integer  | not null , FK |
+* RentalUnitId references RentalUnit , UserId references Users
