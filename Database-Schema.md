@@ -61,4 +61,4 @@
 |  StartDate  |  dateTime |    not null   |
 |   EndDate   |  dateTime |    not null   |
 |  LandlordId |  integer  | not null , FK |
-LandlordId references Landlord , UserId references Users
+*LandlordId references Landlord , UserId references Users
