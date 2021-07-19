@@ -5,6 +5,7 @@
 |       Name      |   string  |      not null     |
 |     Username    |   string  |      not null     |
 |      Email      |   string  |      not null     |
+|     OwnerId     |  integer  |        null       |
 |  HashedPassword |  integer  |      not null     |
 * Username: unique
 * Email : unique
@@ -14,6 +15,8 @@
 |:---------------------:|:----------:|:------------:|
 |           Id          |   integer  | not null, PK |
 |         Title         |   string   |   not null   |
+|         UserId        |   integer  |  not null,FK |
+|         OwnerId       |   integer  |  not null,FK |
 |        Address        |   string   |   not null   |
 |         State         |   string   |   not null   |
 |        ZipCode        |   integer  |   not null   |
@@ -27,6 +30,7 @@
 |         Price         |   decimal  |   not null   |
 | RentalUnitDescription |   string   |   not null   |
 * Address : unique
+* UserId references Users, OwnerId references Users
 
 ## Images
 |  Column Name | Data Type |    Details    |
