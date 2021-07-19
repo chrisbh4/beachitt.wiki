@@ -6,3 +6,4 @@
 |      Email      |   string  | not null, unique  |
 | PastUnitHistory |  integer  |        null       |
 |  HashedPassword |  integer  |      not null     |
+> > BOBS
