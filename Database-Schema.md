@@ -40,14 +40,11 @@
 |      Url     |   string  |    not null   |
 * rentalUnitId references RentalUnits
 
-## LandLord
+## UnitType
 |  Column Name | Data Type  |    Details    |
 |:------------:|:----------:|:-------------:|
 |      Id      |   integer  | not null , PK |
-|    UserId    |   integer  |   not null,FK |
-|     Name     |   string   |    not null   |
-| RentalUnitId |  integer   |  not null ,FK |
-* UserId references Users , RentalUnitid references Rental Units
+|     type     |   string   |    not null   |
 
 ## Reviews ( Joins Table )
 |  Column Name | Data Type  |    Details    |
