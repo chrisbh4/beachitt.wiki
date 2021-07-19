@@ -21,6 +21,8 @@
 |         Rooms         |   integer  |   not null   |
 |       Bathrooms       |   integer  |   not null   |
 |   DistanceFromBeach   |   integer  |   not null   |
+|          lat          |   decimal  |   not null   |
+|          lng          |   decimal  |   not null   |
 |     RentalUnitType    |   integer  |   not null   |
 |          Pool         |   boolean  |   not null   |
 |         Price         |   decimal  |   not null   |
