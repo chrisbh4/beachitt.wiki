@@ -29,6 +29,7 @@
 |          Pool         |   boolean  |   not null   |
 |         Price         |   decimal  |   not null   |
 | RentalUnitDescription |   string   |   not null   |
+|      totalRentals     |   integer  |    null      |
 * Address : unique
 * UserId references Users, OwnerId references Users
 
