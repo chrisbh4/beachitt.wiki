@@ -41,9 +41,10 @@
 |  Column Name | Data Type  |    Details    |
 |:------------:|:----------:|:-------------:|
 |      Id      |   integer  | not null , PK |
+|    UserId    |   integer  |   not null,FK |
 |     Name     |   string   |    not null   |
 | RentalUnitId |  integer   |  not null ,FK |
-* RentalUnitid references Rental Units
+* UserId references Users , RentalUnitid references Rental Units
 
 ## Reviews ( Joins Table )
 |  Column Name | Data Type  |    Details    |
