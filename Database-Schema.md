@@ -15,7 +15,7 @@
 |           Id          |   integer  | not null, PK |
 |         Title         |   string   |   not null   |
 |         OwnerId       |   integer  |  not null,FK |
-|        Address        |   string   |   not null   |
+|          City         |   string   |   not null   |
 |         State         |   string   |   not null   |
 |        ZipCode        |   integer  |   not null   |
 |         Rooms         |   integer  |   not null   |
@@ -23,7 +23,7 @@
 |   DistanceFromBeach   |   integer  |   not null   |
 |          lat          |   decimal  |   not null   |
 |          lng          |   decimal  |   not null   |
-|       UnitTypeId      |   integer  | not null, FK |
+|       UnitType        |   string   | not null, FK |
 |          Pool         |   boolean  |   not null   |
 |         Price         |   decimal  |   not null   |
 | RentalUnitDescription |   string   |   not null   |
@@ -39,11 +39,6 @@
 |      Url     |   string  |    not null   |
 * rentalUnitId references RentalUnits
 
-## UnitType
-|  Column Name | Data Type  |    Details    |
-|:------------:|:----------:|:-------------:|
-|      Id      |   integer  | not null , PK |
-|     type     |   string   |    not null   |
 
 ## Reviews ( Joins Table )
 |  Column Name | Data Type  |    Details    |
